@@ -1,0 +1,43 @@
+div{
+    padding: 15px;
+    font-size: 1,5em;
+    text-align: center;
+}
+.sejarah{
+    background-color: cornflowerblue;
+}
+.matrik{
+    background-color: aqua;
+}
+.kantin{
+    background-color: skyblue;
+}
+.container{
+    display: flex;
+}
+.container1{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 150px 100px;
+    grid-template-areas: "html css js "
+    "preview preview preview";
+    column-gap: 10px;
+    row-gap: 10px;
+}
+.html{
+    background: turquoise;
+    grid-area: html;
+}
+.css{
+    background: steelblue;
+    grid-area: css;
+}
+.js{
+    background: aqua;
+    grid-area: js;
+}
+.preview{
+    background: cornflowerblue;
+    grid-area: preview;
+}
